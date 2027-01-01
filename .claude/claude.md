@@ -29,6 +29,9 @@ Handles formatting/linting. Run `bun run lint` before committing.
 
 For full templates, see `.claude/skills/svelte-patterns/`
 
+### Design
+Before creating or changing anything visible (layout, styling, components, states, motion), load the `emil-design-eng` skill, then any other design skill whose description fits. Do it before planning the design. Skip it when nothing visible changes.
+
 ### Error Handling
 - Server: Log full error to console, return user-friendly message
 - Client: Log to console, show friendly message via state

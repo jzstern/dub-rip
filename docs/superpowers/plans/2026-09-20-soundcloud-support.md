@@ -4094,15 +4094,15 @@ In `src/routes/+layout.svelte` and `src/app.html`, change "Download YouTube audi
   - **Transient:** 403, 429, timeouts, network errors.
   - **Unknown:** everything else, including `Requested format is not available`.
   - **Warnings:** page-markup or oEmbed failures from `fetchSoundCloudTrack`, reported once per lookup.
-- [x] **Step 4: Commit.** Git tracks the project instructions as `.claude/claude.md` (lowercase). On this Mac's case-insensitive filesystem, `git add .claude/CLAUDE.md` exits 0 but stages nothing, so use the tracked spelling:
+- [x] **Step 4: Commit.** Git tracks the project instructions as `.claude/CLAUDE.md` (lowercase). On this Mac's case-insensitive filesystem, `git add .claude/CLAUDE.md` exits 0 but stages nothing, so use the tracked spelling:
 
 ```bash
-git add .claude/claude.md README.md docs/error-reporting.md docs/superpowers/plans/2026-09-20-soundcloud-support.md
+git add .claude/CLAUDE.md README.md docs/error-reporting.md docs/superpowers/plans/2026-09-20-soundcloud-support.md
 git diff --cached --stat
 git commit -m "docs: document SoundCloud support and the upload-title pipeline"
 ```
 
-Expected: `--stat` lists `.claude/claude.md`, `README.md` and `docs/error-reporting.md`, plus the plan if its checkboxes were ticked.
+Expected: `--stat` lists `.claude/CLAUDE.md`, `README.md` and `docs/error-reporting.md`, plus the plan if its checkboxes were ticked.
 
 ### Task 20: Verification and PR
 

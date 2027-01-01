@@ -714,7 +714,7 @@ Hard rules. The plan's Guardrail section explains why.
 2. The plan's code blocks are authoritative. They were checked against this repo and an independent reviewer ran them against their own fixtures. Copy them exactly, regexes especially, and don't "improve" them.
 3. Line numbers in the plan are locators, not guarantees; find code by its content. If the code a step describes isn't there, or differs in substance rather than just position (for example, a PR merged since the plan was written changed it), stop and report NEEDS_CONTEXT. Don't improvise.
 4. Stay local. Never push, open or merge PRs, or change remote, Railway or Sentry state. Never commit to main. Never start a dev server yourself; the one Playwright's webServer starts during \`bun run test:e2e\` is the only exception.
-5. Use Bun (\`bun run …\`, \`bunx …\`). Format code you paste with \`bunx biome check --write <files>\`, never with \`--unsafe\`. Stage files by explicit path; never \`git add -A\` or \`git add .\`. Git tracks the project instructions as \`.claude/claude.md\` (lowercase), so stage that exact path.${e2eRule}
+5. Use Bun (\`bun run …\`, \`bunx …\`). Format code you paste with \`bunx biome check --write <files>\`, never with \`--unsafe\`. Stage files by explicit path; never \`git add -A\` or \`git add .\`. Git tracks the project instructions as \`.claude/CLAUDE.md\` (lowercase), so stage that exact path.${e2eRule}
 ${PHASE === 2 ? "7" : "6"}. Never edit anything under docs/superpowers/ except ticking a checkbox (\`- [ ]\` → \`- [x]\`), and never raise findings about those files.`;
 
 function taskLocator(task) {
